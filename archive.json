@@ -1,0 +1,71 @@
+{
+  "accepted_development": false,
+  "archive_only": true,
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "c98499c87de7774b3338948fd6a0d875514b4428bce433e959c7d9bd35858879",
+  "files": [
+    {
+      "git_blob": "a518c8dd093a877d416105bce992fa1dcb1389da",
+      "mode": "100755",
+      "path": "build.sh",
+      "sha256": "82409153bef45316f6b1060e5a0471c700403b366b56a96cef72ed07c0432e29",
+      "size": 158
+    },
+    {
+      "git_blob": "05ddd2a9fb155f31bf8f775f4fe2e7e394a473b5",
+      "mode": "100755",
+      "path": "run.sh",
+      "sha256": "b431248b3ae0091dfbce4ff671349f23b7843fe1fdd9f363aa8a46f528b5f26e",
+      "size": 182
+    },
+    {
+      "git_blob": "54a9405ea2f614cca829a240db75294b3c083a94",
+      "mode": "100644",
+      "path": "src/gz.h",
+      "sha256": "f22875708e4af96473b7a3b27af4ce0a8d4981d07d1752bfa1ee5591d335b447",
+      "size": 11123
+    },
+    {
+      "git_blob": "99884a0360029877b49d42f04db2edc36adac8a4",
+      "mode": "100644",
+      "path": "src/main.cpp",
+      "sha256": "3e3a3f3e0b0c9db9c4eea69a646d0ce789816ec11da7bd0f9ad05c47a15f271d",
+      "size": 48189
+    }
+  ],
+  "kind": "historical_source_archive",
+  "native_development_id_available": false,
+  "native_development_receipt_available": false,
+  "official_evaluation_eligible": false,
+  "original_attempt": {
+    "adapter": "NVIDIA NIM on Lawrencium",
+    "agent_process_status": "timeout",
+    "base_commit": "cccae2fd526b01456fb438994d0407313eb9e878",
+    "category": "variantcalling",
+    "development_receipt_status": "invalid_submission",
+    "evaluation_status": "not_run",
+    "files_excluded": 1,
+    "model": "MiniMax M3.1 Flash",
+    "opencode": "1.19.5",
+    "provider_model_id": "minimaxai/minimax-m3.1-flash",
+    "reasoning_effort": "max",
+    "scope": "compatibility_probe",
+    "slurm_job_id": "28268590",
+    "slurm_state": "FAILED",
+    "slurm_task": "28259737_34",
+    "source_status": "rejected_snapshot",
+    "source_validation_error": "missing_tool_json"
+  },
+  "original_source": {
+    "artifact_index_sha256": "bfa3469b30876eec1129cfb23c8ce3bec82174113e9de69ebb58372378aa40ca",
+    "attempts_sha256": "4d19319864f163286bf0d84e7aa0d68fd117fe3011c9d5a24e4dee55a213e13a",
+    "branch": "feat/reporting-schema-shiqi",
+    "commit": "9435b4a2b8c546cd2694dde8c8150bf7f10daa7d",
+    "git_tree": "6626620c04b17f532c4f8742c2b0fff5304e6b8c",
+    "path": "analysis/reporting/results/nvidia-nim-20261128-lawrencium/tools/minimax/variantcalling",
+    "repository": "NeLLi-team/biocode-arena"
+  },
+  "ranking_eligible": false,
+  "schema_version": 1,
+  "source_anchor": "Shiqi reporting branch snapshot only"
+}
